@@ -1,0 +1,5 @@
+# Kafio — not committed
+data_pipeline/photos/          # originals with faces; only cropped/blurred copies ship in app/assets
+data_pipeline/output/*.parquet # Overture download (re-fetch with overture.py)
+data_pipeline/output/*.state
+__pycache__/
