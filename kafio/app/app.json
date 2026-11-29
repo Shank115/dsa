@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Kafio",
+    "slug": "kafio",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "kafio",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "app.kafio",
+      "usesAppleSignIn": true
+    },
+    "android": {
+      "package": "app.kafio",
+      "adaptiveIcon": {
+        "backgroundColor": "#FBF3EA",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Kafio — Find your cafe in Bangalore",
+      "shortName": "Kafio",
+      "themeColor": "#A8522A",
+      "backgroundColor": "#FFFBF6"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FBF3EA",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Kafio uses your location only while the app is open, to show cafes near you. You can also pick an area instead."
+        }
+      ],
+      "expo-apple-authentication"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
